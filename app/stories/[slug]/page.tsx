@@ -20,8 +20,8 @@ export async function generateStaticParams() {
     }));
 }
 
-export default function StoryPage({ params }: { params: { slug: string } }) {
-  const { slug } = params;
+export default async function StoryPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
   const storiesDirectory = path.join(process.cwd(), "content/stories");
   const fullPath = path.join(storiesDirectory, `${slug}.md`);
 

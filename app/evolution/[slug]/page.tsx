@@ -20,8 +20,8 @@ export async function generateStaticParams() {
     }));
 }
 
-export default function EvolutionPage({ params }: { params: { slug: string } }) {
-  const { slug } = params;
+export default async function EvolutionPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
   const evolutionDirectory = path.join(process.cwd(), "content/evolution");
   const fullPath = path.join(evolutionDirectory, `${slug}.md`);
 
