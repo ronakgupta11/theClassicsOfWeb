@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: #f5f1e8;
+  --ink: #2b2b2b;
+  --ink-light: #5a5a5a;
+  --accent: #8b4513;
+  --accent-light: #d2691e;
+  --border: #d4c5a9;
+  --vintage-blue: #4a6fa5;
+}
+
+body {
+  color: var(--ink);
+  background: var(--paper);
+  font-family: 'Courier New', Courier, monospace;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.serif-heading {
+  font-family: Georgia, Cambria, 'Times New Roman', serif;
+}
+
+/* Vintage link styling */
+a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-light);
+  text-decoration-thickness: 2px;
+}
+
+/* Code blocks with retro terminal feel */
+code {
+  background: #2b2b2b;
+  color: #00ff00;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9em;
+}
+
+pre {
+  background: #2b2b2b;
+  color: #00ff00;
+  padding: 16px;
+  border-radius: 4px;
+  overflow-x: auto;
+  border: 2px solid #444;
+}
+
+/* Prose styling for markdown content */
+.prose {
+  color: var(--ink);
+}
+
+.prose h2 {
+  margin-top: 2em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0.3em;
+}
+
+.prose h3 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+.prose p {
+  margin-bottom: 1.25em;
+}
+
+.prose ul, .prose ol {
+  margin-bottom: 1.25em;
+  padding-left: 1.5em;
+}
+
+.prose li {
+  margin-bottom: 0.5em;
+}
+
+.prose a {
+  color: var(--vintage-blue);
+  font-weight: 500;
+}
+
+.prose a:hover {
+  color: var(--accent-light);
+}
+
+.prose blockquote {
+  border-left: 4px solid var(--accent);
+  padding-left: 1em;
+  margin-left: 0;
+  font-style: italic;
+  color: var(--ink-light);
+}
